@@ -51,6 +51,10 @@ NestJS, BullMQ, socket.io and Prisma monorepo. Secrets encrypted with AES-256-GC
 
 8 NestJS services over RabbitMQ and ClickHouse: batched ingest, dead-letter queue, alerts to Slack, Telegram, Discord and email.
 
+#### audiobook-xtts — local audiobook narration *(private)*
+
+Python pipeline over Coqui XTTS v2 that narrates txt, fb2 and epub books in a cloned voice. Text is chunked to the model's 182-character limit with sentence and paragraph pauses; every chunk is checked by speech recognition (GigaAM) and re-synthesized, or its stray tail trimmed using ASR word timings.
+
 ---
 
 ### Public code
